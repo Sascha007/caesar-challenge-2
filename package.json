@@ -8,6 +8,6 @@
     "devDependencies": {
         "axios": "^1.22.0",
         "laravel-vite-plugin": "^3.2.1",
-        "vite": "^8.4.2"
+        "vite": "^8.4.4"
     }
 }
