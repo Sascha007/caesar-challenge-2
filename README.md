@@ -208,7 +208,7 @@ $allPossibilities = $caesarService->bruteForce('Khoor Zruog');
 
 ### Technologies Used
 
-- **Backend**: Laravel 12 (PHP 8.4+)
+- **Backend**: Laravel 13 (PHP 8.4+)
 - **Frontend**: Blade Templates
 - **Styling**: Tailwind CSS (CDN)
 - **JavaScript**: Alpine.js (CDN)
