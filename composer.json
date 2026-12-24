@@ -6,8 +6,8 @@
     "license": "MIT",
     "require": {
         "php": "^8.4",
-        "guzzlehttp/guzzle": "^7.2",
-        "laravel/framework": "^12.70",
+        "guzzlehttp/guzzle": "^8.8",
+        "laravel/framework": "^13.49",
         "laravel/sanctum": "^4.0",
         "laravel/tinker": "^3.0.2"
     },
@@ -16,9 +16,9 @@
         "laravel/pint": "^1.24",
         "laravel/sail": "^1.41",
         "mockery/mockery": "^1.6",
-        "nunomaduro/collision": "^8.6",
-        "phpunit/phpunit": "^13.4.8",
-        "spatie/laravel-ignition": "^2.9"
+        "nunomaduro/collision": "^8.10",
+        "phpunit/phpunit": "^13.5.5",
+        "spatie/laravel-ignition": "^2.13"
     },
     "autoload": {
         "psr-4": {
